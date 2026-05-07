@@ -1,0 +1,68 @@
+:root {
+  scroll-behavior: smooth;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.fccontainer {
+  width: 100%;
+  height: 100vh;
+  background-color: #133d6c;
+}
+
+
+/* Styling Navigation bar */
+.navbar{
+    padding-top: 0px;
+    width: 100%;
+    height: 80px;
+    position: fixed; /* bikin navbar tetap */
+    background-color: white;
+    box-shadow: 0px 7px 15px 0 rgba(0, 0, 0, 5);
+}
+
+/* Styling Navigation bar dalam list*/
+.navbar ul li {
+    display: inline; /* Membuat list lurus */
+    font-size: 35px;
+    padding: 30px;
+
+}
+
+/* Styling Navigation bar dalam list*/
+.navbar ul li a {
+    color: black;
+    list-style-type: none; /* Untuk menghilangkan lingkaran list */
+    text-decoration: none; /* Untuk menghilanka baris link */
+    text-transform: capitalize;
+    justify-content: center;
+}
+
+/* Membuat ketika mouse di arahkan akan berubah */
+.navbar ul li a:hover{
+    color: #133d6c;
+}
+
+.judul{
+    padding-top: 100px;
+    padding-left: 30px;
+    color: white;
+    font-size: 30px;
+    text-transform: capitalize;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.judul p {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img{
+  display: flex;
+  max-width: 100%;
+  height: 50%;
+  justify-content: right;
+
+}
