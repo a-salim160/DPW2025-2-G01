@@ -8,20 +8,20 @@ document.addEventListener("DOMContentLoaded", function () {
         // dijalankan terlebih dahulu sebelum data dikirim.
     form.addEventListener("submit", function (event) {
 
-        //* Menghentikan perilaku default form (mengirim data ke server)
-        //* karena ini hanya simulasi validasi client-side
+        // Menghentikan perilaku default form (mengirim data ke server)
+        // karena ini hanya simulasi validasi client-side
         event.preventDefault();
 
-        //* Membersihkan pesan sukses sebelumnya jika ada
+        // Membersihkan pesan sukses sebelumnya jika ada
         hideSuccessMessage();
 
-        //* Melakukan validasi semua field dalam form 
+        // Melakukan validasi semua field dalam form 
         var isFormValid = validateAllFields();
 
-        //* Jika semua validasi lolos, tampilkan pesan sukses 
+        // Jika semua validasi lolos, tampilkan pesan sukses 
         if (isFormValid) {
             showSuccessMessage();
-            //* Pada implementasi nyata, form.submit() akan dipanggil di sini 
+        // Pada implementasi nyata, form.submit() akan dipanggil di sini 
         }
     });
 
